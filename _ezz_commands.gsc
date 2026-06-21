@@ -6,7 +6,7 @@
 #include maps\mp\zombies\_zm_perks;
 #include maps\mp\zombies\_zm_weapons;
 #include maps\mp\zombies\_zm_powerups;
-init()
+#init()
 {
     // ==========================================
     // PRECACHE TEXTURES (Prevents crashing)
